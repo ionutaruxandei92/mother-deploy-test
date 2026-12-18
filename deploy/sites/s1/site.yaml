@@ -9,4 +9,4 @@ tenants: []
 branch: main
 apps:
   - {name: legal-demo, revision: a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1}
-  - {name: crm-demo, revision: c0ffee1111111111111111111111111111111111}
+  - {name: crm-demo, revision: c0ffee6666666666666666666666666666666666}
