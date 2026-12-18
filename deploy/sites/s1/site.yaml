@@ -1,0 +1,12 @@
+apiVersion: mother.vitreo/v1
+kind: Site
+name: s1
+description: Fictional test site.
+mode: local
+arch: amd64
+ring: 1
+tenants: []
+branch: main
+apps:
+  - {name: legal-demo, revision: a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1}
+  - {name: crm-demo, revision: b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2}

@@ -1,0 +1,14 @@
+# A stand-in for CI: passes, unless a file QA_FAIL exists (to test a failing check).
+name: qa-check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  qa-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fail on purpose when QA_FAIL exists
+        run: |
+          if [ -e QA_FAIL ]; then echo "QA_FAIL present, failing on purpose"; exit 1; fi
