@@ -1,4 +1,5 @@
-# A stand-in for CI: passes, unless a file QA_FAIL exists (to test a failing check).
+# A stand-in for CI: passes, unless a file QA_FAIL exists or a site file names a revision
+# starting with `dead` (to test a failing check on a deploy pull request).
 name: qa-check
 on:
   pull_request:
@@ -12,3 +13,6 @@ jobs:
       - name: fail on purpose when QA_FAIL exists
         run: |
           if [ -e QA_FAIL ]; then echo "QA_FAIL present, failing on purpose"; exit 1; fi
+      - name: fail on purpose for a revision starting with dead
+        run: |
+          if grep -rq "revision: dead" deploy/sites; then echo "dead revision, failing on purpose"; exit 1; fi
