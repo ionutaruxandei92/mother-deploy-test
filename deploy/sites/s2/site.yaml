@@ -8,5 +8,5 @@ ring: 2
 tenants: []
 branch: main
 apps:
-  - {name: legal-demo, revision: ab02888888888888888888888888888888888888}
-  - {name: crm-demo, revision: ab02888888888888888888888888888888888888}
+  - {name: legal-demo, revision: ab03888888888888888888888888888888888888}
+  - {name: crm-demo, revision: ab03888888888888888888888888888888888888}
